@@ -2,14 +2,6 @@
 
 ### A passionate developer from Germany.
 
-- 🔭 I'm currently working on **an alternative to Instagram that is focused on privacy and transparency, also to bring back the old days of socialmedia, when it was about the pictures, not the algorithm..**
-
-- 🌱 I'm currently learning **Rust & Next.js.**
-
-- 👯 I'm looking to collaborate on **open source projects, that help everyone.**
-
-- 🤝 I'm looking for help with **UX/UI.**
-
 - 💬 Ask me about **Anything :)**
 
 - 📫 How to reach me **github@mergedcloud.de**
